@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <!-- PART 1 REQUIREMENT: Sets document metadata, including character encoding, viewport, description, and author. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The International Ghosts and Aliens Club collects unusual ghost, alien, and cryptid reports from around the world.">
+  <meta name="author" content="Octavio Mora">
+  <meta name="keywords" content="ghost sightings, alien sightings, paranormal, cryptids, forum">
+
+  <title>IGAC | Home — Where the Paranormal Is Our Normal</title>
+
+  <!-- PART 1 REQUIREMENT: Links external CSS stylesheets and JavaScript file to format the webpage. -->
+  <link rel="stylesheet" href="styleformat.css">
+  <link rel="stylesheet" href="layoutformat.css">
+  <script src="script.js" defer></script>
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="IGAC home">✦ IGAC</a>
+
+      <!-- PART 1 REQUIREMENT: Creates navigation links that allow visitors to move between website pages. -->
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="didyouknow.html">Did You Know?</a>
+
+        <div class="dropdown">
+          <button class="dropbtn" type="button" aria-haspopup="true">Explore ▾</button>
+          <div class="dropdown-content">
+            <a href="#monthlydiscovery">Featured report</a>
+            <a href="didyouknow.html#theory1">Moon theory</a>
+            <a href="didyouknow.html#theory2">Mothman theory</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="hero">
+      <p class="eyebrow">The International Ghosts &amp; Aliens Club</p>
+      <h1>Where the paranormal is our normal.</h1>
+      <p class="hero-copy">Strange lights, unexplained footsteps, mysterious visitors — every report is a new piece of the puzzle.</p>
+      <a class="button-link" href="didyouknow.html">Explore the case files <span aria-hidden="true">→</span></a>
+      <span class="hero-orbit orbit-one" aria-hidden="true"></span>
+      <span class="hero-orbit orbit-two" aria-hidden="true"></span>
+    </div>
+  </header>
+
+  <nav class="quick-nav" aria-label="On this page">
+    <ul>
+      <li><a href="#introduction">What we do</a></li>
+      <li><a href="#monthlydiscovery">Discovery of the month</a></li>
+      <li><a href="#field-notes">Field notes</a></li>
+    </ul>
+  </nav>
+
+  <!-- PART 1 REQUIREMENT: Uses semantic sectioning, grouping, and text-level elements to organize webpage content. -->
+  <main class="page-shell">
+    <section id="introduction" class="intro-section">
+      <div>
+        <p class="eyebrow">Welcome, investigators</p>
+        <h2>Curiosity is our compass.</h2>
+      </div>
+      <div>
+        <p>Here at the <strong>International Ghosts and Aliens Club (IGAC)</strong>, we investigate the things and events the wider public calls <em>paranormal</em>. We collect community reports, compare unusual accounts, and keep an open mind about mysteries that may not have easy explanations.</p>
+        <p>Our community brings together people from around the world. We encourage members to share what they witnessed, where it happened, and what evidence they have — while remembering that a strange story is a starting point, not proof.</p>
+        <a class="text-link" href="aboutus.html">Get to know the club &amp; its founder →</a>
+      </div>
+    </section>
+
+    <section id="monthlydiscovery" class="feature-section">
+      <div class="section-heading">
+        <p class="eyebrow">Community spotlight · Case 014</p>
+        <h2>Discovery of the month</h2>
+      </div>
+      <article class="feature-grid">
+        <div class="feature-image-wrap">
+
+	  <!-- PART 1 REQUIREMENT: Displays inline images with alternative text descriptions. -->
+          <img src="https://i.pinimg.com/736x/6b/6a/8c/6b6a8c2f8718ed4153bffd15e4ff8c1d.jpg" alt="Unusual stone that resembles an alien artifact">
+          <span class="image-tag">Submitted sighting</span>
+        </div>
+        <div class="feature-copy">
+          <h3>The pancake pantry mystery</h3>
+          <p class="report-meta">Submitted by <strong>Jake Fairfield</strong> · Coastal encounter</p>
+          <p>Jake found a curious stone near the beach and took it home because of its unusual appearance. That night, he dreamed of extraterrestrial visitors making breakfast pancakes. When he woke up, the pancake mix was gone.</p>
+          <p>Was it sleepwalking? A midnight snack? Or did visitors from another world need breakfast supplies? The club is still investigating — and would appreciate any leads involving mysteriously empty pantries.</p>
+          <a class="text-link" href="didyouknow.html">Browse more strange theories →</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="field-notes" class="field-notes">
+      <div class="section-heading">
+        <p class="eyebrow">Before you submit</p>
+        <h2>Good field notes matter</h2>
+      </div>
+      <div class="notes-grid">
+        <article class="note-card"><span class="note-number">01</span><h3>Record the details</h3><p>Write down the date, time, location, weather, and what you observed as soon as possible.</p></article>
+        <article class="note-card"><span class="note-number">02</span><h3>Keep your evidence</h3><p>Save original photos, video, and audio. Avoid editing the only copy of a recording.</p></article>
+        <article class="note-card"><span class="note-number">03</span><h3>Stay curious</h3><p>Consider ordinary explanations too. A careful question can be more useful than a quick conclusion.</p></article>
+      </div>
+    </section>
+
+<!-- FORM SECTION: Allows visitors to submit paranormal sighting reports -->
+<section id="sighting-form" class="form-section">
+
+  <h2>Submit Your Own Sighting!</h2>
+  <p>Have you seen something unusual? Tell the IGAC community!</p>
+
+  <!-- Creates a form with required fields and validation -->
+  <form action="#" method="get">
+
+    <!-- FIELDSET 1: Personal information -->
+    <fieldset>
+      <legend>Witness Information</legend>
+
+      <!-- Text input with length and pattern validation -->
+      <label for="witness-name">Your Name:</label>
+      <input
+        type="text"
+        id="witness-name"
+        name="witnessName"
+        minlength="2"
+        maxlength="40"
+        pattern="[A-Za-z][A-Za-z '-]{1,39}"
+        required
+        placeholder="Enter your name">
+
+      <!-- Email input: automatically provides a mobile email keyboard -->
+      <label for="witness-email">Email Address:</label>
+      <input
+        type="email"
+        id="witness-email"
+        name="email"
+        maxlength="60"
+        required
+        placeholder="example@email.com">
+    </fieldset>
+
+    <!-- FIELDSET 2: Sighting information -->
+    <fieldset>
+      <legend>Sighting Details</legend>
+
+      <!-- Date and time input -->
+      <label for="sighting-time">Date and Time:</label>
+      <input
+        type="datetime-local"
+        id="sighting-time"
+        name="sightingTime"
+        required>
+
+      <!-- Datalist: provides suggested locations for the input -->
+      <label for="location">Where did it happen?</label>
+      <input
+        type="text"
+        id="location"
+        name="location"
+        list="location-options"
+        minlength="2"
+        maxlength="60"
+        required
+        placeholder="Enter a location">
+
+      <datalist id="location-options">
+        <option value="Utah, USA">
+        <option value="New York, USA">
+        <option value="Monterrey, Mexico">
+        <option value="London, England">
+        <option value="Roswell, New Mexico">
+      </datalist>
+
+      <!-- Selection list: allows visitors to select a sighting category -->
+      <label for="sighting-type">Type of Sighting:</label>
+      <select id="sighting-type" name="sightingType" required>
+        <option value="">Choose a category</option>
+        <option value="ghost">Ghost</option>
+        <option value="alien">Alien</option>
+        <option value="cryptid">Cryptid</option>
+        <option value="ufo">Unidentified Flying Object</option>
+        <option value="other">Other</option>
+      </select>
+    </fieldset>
+
+    <!-- FIELDSET 3: Additional sighting information -->
+    <fieldset>
+      <legend>Describe Your Experience</legend>
+
+      <!-- Radio buttons: visitors select one answer -->
+      <p>How certain are you about what you saw?</p>
+
+      <label>
+        <input type="radio" name="certainty" value="very" required>
+        Very certain
+      </label>
+
+      <label>
+        <input type="radio" name="certainty" value="somewhat">
+        Somewhat certain
+      </label>
+
+      <label>
+        <input type="radio" name="certainty" value="unsure">
+        Not sure
+      </label>
+
+      <!-- Spinner: numerical input with minimum and maximum values -->
+      <label for="witness-count">Number of witnesses:</label>
+      <input
+        type="number"
+        id="witness-count"
+        name="witnessCount"
+        min="1"
+        max="100"
+        step="1"
+        required>
+
+      <!-- Range slider: measures how unusual the experience was -->
+      <label for="strangeness">How strange was the experience? (1–10)</label>
+      <input
+        type="range"
+        id="strangeness"
+        name="strangeness"
+        min="1"
+        max="10"
+        value="5">
+
+      <!-- Checkboxes: visitors may select multiple options -->
+      <p>What evidence do you have?</p>
+
+      <label>
+        <input type="checkbox" name="evidence" value="photo">
+        Photograph
+      </label>
+
+      <label>
+        <input type="checkbox" name="evidence" value="video">
+        Video recording
+      </label>
+
+      <label>
+        <input type="checkbox" name="evidence" value="audio">
+        Audio recording
+      </label>
+
+      <label>
+        <input type="checkbox" name="evidence" value="witness">
+        Additional witnesses
+      </label>
+
+      <!-- Text area: allows a longer written description -->
+      <label for="description">Describe what happened:</label>
+      <textarea
+        id="description"
+        name="description"
+        rows="6"
+        minlength="10"
+        maxlength="1000"
+        required
+        placeholder="Tell us everything you remember..."></textarea>
+    </fieldset>
+
+    <!-- SUBMIT AND RESET BUTTONS -->
+    <div class="form-buttons">
+      <button type="submit">Submit Sighting</button>
+      <button type="reset">Cancel / Reset</button>
+    </div>
+
+  </form>
+</section>
+
+<!-- JAVASCRIPT SECTION: Displays current date and time -->
+<section id="javascript-tools">
+
+  <h2>IGAC Investigation Tools</h2>
+
+  <!-- Displays the current day and time from JavaScript -->
+  <p>Current Date and Time:</p>
+  <p id="currentDateTime">Loading current time...</p>
+
+  <!-- Button that calls the JavaScript alert function -->
+  <button type="button" onclick="showWelcomeAlert()">
+    Welcome Message
+  </button>
+
+  <!-- Countdown input and controls -->
+  <h3>Investigation Countdown</h3>
+
+  <!-- Number input for countdown seconds -->
+  <label for="countdownInput">
+    Enter countdown seconds:
+  </label>
+
+  <input
+    type="number"
+    id="countdownInput"
+    min="1"
+    max="3600"
+    value="10">
+
+  <!-- Calls the countdown JavaScript function -->
+  <button type="button" onclick="startCountdown()">
+    Start Countdown
+  </button>
+
+  <!-- Displays the remaining countdown time -->
+  <p id="countdownDisplay">Countdown ready!</p>
+
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div><h2>Seen something unusual?</h2><p>Send your report to <a href="mailto:igacinboxofficial@yahoo.com">igacinboxofficial@yahoo.com</a>.</p></div>
+
+    <!-- PART 1 REQUIREMENT: Uses HTML character references such as &copy; and &amp;. -->
+    <p class="copyright">&copy; 2007–2026 The International Ghosts and Aliens Club. All rights reserved.</p>
+
+  </footer>
+</body>
+</html>

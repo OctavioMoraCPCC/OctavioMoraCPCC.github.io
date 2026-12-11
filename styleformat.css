@@ -1,0 +1,85 @@
+/* IGAC shared visual style */
+:root {
+  --ink: #D9DDDC;
+  --muted: #aeb8b7;
+  --background: #3E424B;
+  --deep: #222021;
+  --turquoise: #40E0D0;
+  --lime: #C7EA46;
+  --panel: #30343c;
+  --line: rgba(217, 221, 220, .16);
+}
+
+/* PART 1 REQUIREMENT: Formats lists, backgrounds, and text using consistent colors, fonts, and visual styling. */
+h1, h2, h3, h4, h5, h6, p { 
+color: var(--ink); font-family: Georgia, serif; 
+}
+
+/* PART 1 REQUIREMENT: Formats lists, backgrounds, and text using consistent colors, fonts, and visual styling. */
+body { 
+background-color: var(--background); color: var(--ink); 
+}
+
+/* PART 1 REQUIREMENT: Formats lists, backgrounds, and text using consistent colors, fonts, and visual styling. */
+ul { 
+list-style-type: "★ "; color: var(--ink); padding-left: 1.25rem; 
+}
+
+a { 
+color: var(--turquoise); text-decoration: none; transition: color .2s ease; 
+}
+
+/* PART 1 REQUIREMENT: Uses hyperlink pseudo-classes to change link appearance when visitors hover or focus on links. */
+a:hover, a:focus-visible { 
+color: var(--lime); 
+}
+
+/* PART 1 REQUIREMENT: Uses pseudo-classes and pseudo-elements to change the appearance of selected webpage elements. */
+a:focus-visible, button:focus-visible { 
+outline: 2px dashed var(--lime); outline-offset: 4px; 
+}
+
+/* PART 1 REQUIREMENT: Formats lists, backgrounds, and text using consistent colors, fonts, and visual styling. */
+header { 
+background-color: var(--deep); 
+}
+
+.biography { 
+font-family: Arial, sans-serif; line-height: 1.8; 
+}
+
+.heading-title { 
+background-color: var(--deep); text-transform: uppercase; padding: .8rem 1rem; letter-spacing: .04em; 
+}
+
+#theory1, #theory2 { 
+background-color: #D9DDDC; 
+}
+
+/* PART 1 REQUIREMENT: Uses contextual selectors to format specific elements based on their location in the HTML. */
+#theory1 p, #theory2 p { 
+color: #222021; 
+}
+
+#theory1 h2, #theory2 h2 { 
+color: var(--ink); 
+}
+
+/* PART 1 REQUIREMENT: Uses pseudo-classes and pseudo-elements to change the appearance of selected webpage elements. */
+::selection { 
+background: var(--lime); color: var(--deep); 
+}
+
+p::selection { 
+background: var(--turquoise); 
+}
+
+/* PART 1 REQUIREMENT: Uses attribute selectors to target HTML elements based on their attributes. */
+.main-nav a[aria-current="page"] { 
+color: var(--lime); border-bottom: 2px solid var(--lime); 
+}
+
+/* PART 1 REQUIREMENT: Uses attribute selectors to target HTML elements based on their attributes. */
+a[href^="mailto:"] { 
+overflow-wrap: anywhere; 
+}
